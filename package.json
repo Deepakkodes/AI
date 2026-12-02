@@ -1,0 +1,16 @@
+{
+  "name": "co-hort-practice",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "hello": "node hello.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "openai": "^7.68.0",
+    "tiktoken": "^1.0.22"
+  }
+}
