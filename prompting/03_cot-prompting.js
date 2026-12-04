@@ -1,5 +1,8 @@
-import "dotenv/config";
+import dotenv from "dotenv";
+import { fileURLToPath } from "node:url";
 import { OpenAI } from "openai";
+
+dotenv.config({ path: fileURLToPath(new URL("../.env", import.meta.url)) });
 
 const client = new OpenAI({
     apiKey: process.env.OPENAI_API_KEY,
@@ -47,7 +50,7 @@ async function main(prompt) {
         const result = await client.chat.completions.create({
             model: "gpt-6.2-sol",
             messages: [{
-                role: system,
+                role: "system",
                 content: systemPrompt
             }, {
                 role: "user",
